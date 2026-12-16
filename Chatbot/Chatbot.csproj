@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Chatbot</AssemblyName>
+    <RootNamespace>Chatbot</RootNamespace>
+  </PropertyGroup>
+
+  <!-- HttpClient ve System.Text.Json .NET 6.0'da yerleşiktir -->
+
+</Project>
